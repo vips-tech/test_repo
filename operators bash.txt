@@ -13,3 +13,5 @@ fi
 if [ $age -lt 18 ] || [ $age -gt 60 ]; then
   echo "Not Working Age"
 fi
+
+#!bin/bash
