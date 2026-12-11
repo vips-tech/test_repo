@@ -1,0 +1,15 @@
+-eq
+-ne
+-gt
+-lt
+-ge
+-le
+
+
+if [ $age -ge 18 ] && [ $age -le 60 ]; then
+  echo "Working Age"
+fi
+
+if [ $age -lt 18 ] || [ $age -gt 60 ]; then
+  echo "Not Working Age"
+fi
